@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Search results</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main>
+      <nav>
+        <img src="images/PWA - Logo (1).png" alt="Logo" />
+        <h1>MyCanteen - Search</h1>
+        <ul class="topnav">
+            <li><a href="/"><img src="images/PWA - Logo (1).png" alt="Home" class="nav-icon"/></a></li>
+            <li><a href="/order.html"><img src="images/PWA - Order.png" alt="Order" class="nav-icon"/></a></li>
+        </ul><!-- same as other files -->
+      </nav>
+      <section class="search-controls"> 
+        <div class="wide-search-box"> 
+          <input type="text" placeholder="Search menu..." />
+          <button type="button">Search</button> <!--input and box to for search -->
+        </div>
+        <div class="filter-options">
+          <label for="sort-select">Sort by:</label>
+          <select id="sort-select">
+            <option value="Alphabetical">Alphabetical</option> <!-- Drop down box for sort options, first option is always default-->
+            <option value= "Price">Price</option>
+          </select>
+          <label for="category-filter">Filter by Category:</label>  <!-- drop down box for genre filter-->
+          <select id="category-filter">
+              <option value = "all">All</option> 
+              <option value="Sandwiches">Sandwiches</option>
+              <option value = "Salads">Salads</option>
+              <option value="Sushi Rolls">Sushi Rolls</option>
+              <option value ="Snacks">Snacks</option>
+              <option value="Wraps">Wraps</option>
+              <option value ="Turkish Rolls">Turkish Rolls</option>
+              <option value="Breakfast">Breakfast</option>
+              <option value ="Loaded Subs">Loaded Subs</option>
+              <option value="Hot Bites">Hot Bites</option>
+              <option value="Drinks">Drinks</option>
+              <option value ="Rice & Pasta">Rice & Pasta</option>
+              <option value="Homemade Pizza">Homemade Pizza</option>
+              <option value="Pastries">Pastries</option>
+              <option value ="Toasted Wraps">Toasted Wraps</option>
+              <option value ="Burgers">Burgers</option>
+            </select>
+        </div>
+      </section>
+      <div class= "container">
+        <div class= "box">
+          <h2 id = "results-heading">Search results</h2>
+          <h3 id="query-term">All Foods</h3> <!-- Search results text contianer-->
+        </div> 
+        <div id= "cards-container" class="cards-container"></div> <!-- from before -->
+      </div>
+      <div id="order-toast" class="order-toast">Added to order!</div> <!-- the popup toast notifiaction -->
+    </main>
+  <script src="js/search.js"></script>
+  <script src="js/order.js"></script>
+  </body>
+</html>

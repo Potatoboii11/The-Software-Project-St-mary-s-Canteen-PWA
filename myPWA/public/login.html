@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>MyCanteen - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="/images/PWA - Favicon (1).png">
+</head>
+<body>
+    <main>
+    <nav>
+        <img src="images/PWA - Logo (1).png" alt="Logo" />
+        <h1>MyCanteen - Login</h1>
+        <ul class="topnav">
+            <li><a href="/">Home</a></li>
+        </ul> <!-- same as other files -->
+    </nav>
+    <div class= "container">
+        <div class= "box auth-box">
+            <h2>Welcome</h2>
+            <p id="auth-error" class="auth-error"></p>
+            <input type="text" id="username" placeholder="Username" class="auth-input"/> <!--username input-->
+            <input type="password" id="password" placeholder="Password" class="auth-input"/> <!--password input-->
+            <div class="auth-buttons"> 
+                <button class="auth-btn" onclick="authentication('login')">Login</button> <!--login button, calls authentication with 'login' as argument so login code is run-->
+                <button class="auth-btn secondary" onclick="authentication('signup')">Sign Up</button> <!--singup as argument instead of login-->
+            </div>
+        </div> 
+        <div id= "cards-container" class="cards-container"></div> <!--from before-->
+    </div>
+    </main>
+    <script src="js/login.js"></script> <!--login.js for logic-->
+</body>
+</html>

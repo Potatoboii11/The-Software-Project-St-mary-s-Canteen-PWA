@@ -1,0 +1,42 @@
+<!DOCTYPE html> 
+<html lang="en"> <!--language set t english-->
+  <head>
+    <script>
+    if (!sessionStorage.getItem('user')) { //checks if user is logged in by seeing if the user is logged in or not through session storage and rediects them to login.html so no unauthaised access is posible
+      window.location.href = '/login.html'
+    }
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- scaling for mobile devices -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self';"> <!--only allows scripts from this site, blocking external scripts-->
+    <link rel="stylesheet" href="css/style.css" /> <!-- loading my style sheets -->
+    <title>MyCanteen</title> <!--browser title-->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/x-icon" href="/images/PWA - Favicon (1).png"> <!--favicon-->
+  </head>
+  <body>
+    <main>
+      <nav> <!-- nav bar, with logo, site title and search icon -->
+        <img src="images/PWA - Logo (1).png"/> 
+        <h1>MyCanteen</h1>
+        <ul class="topnav">
+            <img src="images/searchicon.png" id="search-nav-button" alt="Search" class="search-icon" /> <!--search icon-->
+            <li><a href="/order.html"><img src="images/PWA - Order.png" alt="Order" class="nav-icon"/></a></li> <!--cart icon-->
+            <li id="pending-link" style="display:none;"><a href="/pending.html"><img src="images/PWA - PendingOrders.png" alt="Pending Orders" class="nav-icon"/></a></li> <!--pending orders icon-->
+        </ul>
+      </nav>
+      <div class="container"> <!--main container -->
+        <div class = 'box'>
+          <h2>Welcome to MyCanteen!</h2>
+          <p>Search and order your favourite foods!</p>
+      </div>
+        <div id="cards-container" class="cards-container"> <!--empty for now, cards will be inserted by app.js -->
+        </div>
+      </div>
+      <div id="order-toast" class="order-toast">Added to order!</div> ,<!--the popup toast notifiaction-->
+    </main>
+  <script src="js/app.js"></script> <!--loads the logic for the home page -->
+  <script src="js/order.js"></script> <!-- runs logic for order system, used on multiple pages so its seperate-->
+</body>
+</html>

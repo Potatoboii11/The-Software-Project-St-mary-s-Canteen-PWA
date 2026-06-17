@@ -1,0 +1,73 @@
+<!DOCTYPE html> 
+<html lang="en"> <!--language set t english-->
+    <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self';">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- scaling for mobile devices -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self';"> <!--only allows scripts from this site, blocking external scripts-->
+    <link rel="stylesheet" href="css/style.css" /> <!-- loading my style sheets -->
+    <title>MyCanteen</title> <!--browser title-->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/x-icon" href="/images/PWA - Favicon (1).png"> <!--favicon-->
+    </head>
+    <body>
+    <main>
+        <nav> <!-- nav bar, with logo, site title and search icon -->
+            <img src="images/PWA - Logo (1).png"/> 
+            <h1>MyCanteen</h1>
+            <ul class="topnav">
+                <li><a href="/index.html">Home</a></li>
+            </ul>
+        </nav>
+        <div class="container"> <!--main container -->
+            <div class = 'box'>
+                <h2>Your Order</h2>
+                <div id="order-container" class="cards-container"></div>
+                <div id="pay-section" style="display:none;">
+                <p id="order-total" class="order-total"></p>
+                <h3 class="pay-title">Pickup Time</h3>
+                <p id="pay-error" class="auth-error"></p>
+                <select id="pickup-day" class="auth-input"> <!--dropdown for pickup day, only allows weekdays since thats when shop is open-->
+                    <option value="">Select Day</option>
+                    <option value="Monday">Monday</option>
+                    <option value="Tuesday">Tuesday</option>
+                    <option value="Wednesday">Wednesday</option>
+                    <option value="Thursday">Thursday</option>
+                    <option value="Friday">Friday</option>
+                </select>
+                <select id="pickup-time" class="auth-input"> <!--dropdown for pickup times, from 8-1.30 since those are close to opening closing times-->
+                    <option value="">Select Time</option>
+                    <option value="08:00">8:00am</option>
+                    <option value="08:15">8:15am</option>
+                    <option value="08:30">8:30am</option>
+                    <option value="08:45">8:45am</option>
+                    <option value="09:00">9:00am</option>
+                    <option value="09:15">9:15am</option>
+                    <option value="09:30">9:30am</option>
+                    <option value="09:45">9:45am</option>
+                    <option value="10:00">10:00am</option>
+                    <option value="10:15">10:15am</option>
+                    <option value="10:30">10:30am</option>
+                    <option value="10:45">10:45am</option>
+                    <option value="11:00">11:00am</option>
+                    <option value="11:15">11:15am</option>
+                    <option value="11:30">11:30am</option>
+                    <option value="11:45">11:45am</option>
+                    <option value="12:00">12:00pm</option>
+                    <option value="12:15">12:15pm</option>
+                    <option value="12:30">12:30pm</option>
+                    <option value="12:45">12:45pm</option>
+                    <option value="13:00">1:00pm</option>
+                    <option value="13:15">1:15pm</option>
+                    <option value="13:30">1:30pm</option>
+                </select>
+                <input type="text" id="card-number" placeholder="Card Number (16 digits)" class="auth-input" maxlength="16"/> <!--basic card num input, to make it simple, only 16 letters is required, and it doesnt get saved at all. -->
+                <button id="pay-btn" class="auth-btn">Place Order</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="js/order.js"></script>
+    </body>
+</html>

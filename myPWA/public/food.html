@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self';">
+    <link rel="stylesheet" href="css/style.css" />
+    <title>MyCanteen</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/x-icon" href="/images/PWA - Favicon (1).png">
+  </head>
+  <body>
+    <main>
+      <nav>
+        <img src="images/PWA - Logo (1).png"/>
+        <h1>MyCanteen</h1>
+        <ul class="topnav">
+            <img src="images/searchicon.png" id="search-nav-button" alt="Search" class="search-icon" />
+            <li><a href="/"><img src="images/PWA - Logo (1).png" alt="Home" class="nav-icon"/></a></li>
+            <li><a href="/order.html"><img src="images/PWA - Order.png" alt="Order" class="nav-icon"/></a></li>
+        </ul>
+      </nav> <!--before this point, is the same-->
+      <div class="container">
+        <div class="box">
+          <div class="food-layout">
+            <div class="food-image">
+              <img id="food-cover" src="/images/placeholder.png" alt="Food Cover" />
+            </div>
+          <div class="food-info" id="food-details">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="order-toast" class="order-toast">Added to order!</div>
+  </main>
+  <script src="js/food.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>
